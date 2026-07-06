@@ -1,0 +1,10 @@
+# Python 
+__pycache__/ 
+*.pyc 
+.venv/ 
+.env 
+*.log 
+.DS_Store 
+models/ 
+data/raw_videos/ 
+*.exe 

@@ -1,0 +1,7 @@
+opencv-python
+streamlit
+pandas
+numpy
+scikit-learn
+requests
+python-dotenv
